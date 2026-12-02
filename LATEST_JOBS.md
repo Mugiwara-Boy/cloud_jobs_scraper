@@ -1,6 +1,6 @@
 # LATEST JOBS TO BE PROCESSED BY CLAUDE
 
-- AXON: Belgium Axon Pulse Event 2026 - Careers Interest | https://job-boards.greenhouse.io/axon/jobs/7757947003
-- AXON: Senior Roadshow Events Specialist | https://job-boards.greenhouse.io/axon/jobs/8199659003
-- ANYBOTICS: Marketing Intern - Events & Community | https://jobs.lever.co/anybotics/d5b4a438-2d8f-4964-8adf-21bd697f5338
-- BFSAULHOTELS: Private Dining & Event Sales Manager | https://jobs.lever.co/bfsaulhotels/703a0e8f-5994-452c-858f-73a98f83ef56
+- ABNORMALSECURITY: Senior Strategic Events Manager | https://abnormal.ai/careers/jobs/8217368003?gh_jid=8217368003
+- AEGWORLDWIDE: Manager, Sales - Special Events  | https://job-boards.greenhouse.io/aegworldwide/jobs/8962797002
+- BABYLIST: Senior Experiential Producer - Los Angeles(6 Month Contract) | https://job-boards.greenhouse.io/babylist/jobs/6254912004
+- BEHAVOX: Marketing Events Manager  | https://job-boards.greenhouse.io/behavox/jobs/8132556
