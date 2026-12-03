@@ -1,6 +1,6 @@
 # LATEST JOBS TO BE PROCESSED BY CLAUDE
 
-- ABNORMALSECURITY: Senior Strategic Events Manager | https://abnormal.ai/careers/jobs/8217368003?gh_jid=8217368003
-- AEGWORLDWIDE: Manager, Sales - Special Events  | https://job-boards.greenhouse.io/aegworldwide/jobs/8962797002
-- BABYLIST: Senior Experiential Producer - Los Angeles(6 Month Contract) | https://job-boards.greenhouse.io/babylist/jobs/6254912004
-- BEHAVOX: Marketing Events Manager  | https://job-boards.greenhouse.io/behavox/jobs/8132556
+- AXIOS: Event Manager, Axios Local Connect | https://job-boards.greenhouse.io/axios/jobs/8439107
+- AXON: Senior Roadshow Events Specialist | https://job-boards.greenhouse.io/axon/jobs/8222591003
+- SPOTME: Event Project Manager, Life Sciences (German-speaking, Europe - Remote) | https://job-boards.greenhouse.io/spotme/jobs/7832406003
+- SPOTME: Event Project Manager, Life Sciences (US - Remote) | https://job-boards.greenhouse.io/spotme/jobs/7992523003
