@@ -1,6 +1,6 @@
 # LATEST JOBS TO BE PROCESSED BY CLAUDE
 
-- AXIOS: Event Manager, Axios Local Connect | https://job-boards.greenhouse.io/axios/jobs/8439107
-- AXON: Senior Roadshow Events Specialist | https://job-boards.greenhouse.io/axon/jobs/8222591003
-- SPOTME: Event Project Manager, Life Sciences (German-speaking, Europe - Remote) | https://job-boards.greenhouse.io/spotme/jobs/7832406003
-- SPOTME: Event Project Manager, Life Sciences (US - Remote) | https://job-boards.greenhouse.io/spotme/jobs/7992523003
+- APALEO: Field Marketing Manager - France (f/m/d) | https://job-boards.greenhouse.io/apaleo/jobs/8225232003
+- SPEKTRUM:  Master Events List / Master  Incidents List  Intelligence Coordinator | https://spektrum-group.com/jobs?gh_jid=5058086101
+- SPEKTRUM:  Master Events List / Master  Incidents List Specialist  | https://spektrum-group.com/jobs?gh_jid=5058033101
+- SPHEREENTERTAINMENT: Coordinator Event Sales | https://www.sphereentertainmentco.com/job/5302656007?gh_jid=5302656007
