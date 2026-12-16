@@ -1,6 +1,6 @@
 # LATEST JOBS TO BE PROCESSED BY CLAUDE
 
-- AIPCONNECT: Account Executive (Experiential Marketing) | https://jobs.lever.co/aipconnect/f35f871c-78d7-4666-a41c-8d420d5fb983
-- AIPCONNECT: Production Manager (Experiential Marketing) | https://jobs.lever.co/aipconnect/224d85ec-e29c-41f8-a652-0c5fc6a15867
-- BLOOM: Event Manager | The Forum | https://jobs.lever.co/bloom/9e9a3ccd-5cd0-4728-a811-8405fde1d13a
-- BOGAARDGROUP: EMEA Critical Event Response Specialist | https://jobs.lever.co/bogaardgroup/92ef04c2-3d17-4997-a07c-a4e07cb6ce17
+- CIC: Event Experience & Marketing Coordinator - Venture Café London, UK | https://jobs.lever.co/cic/9fa5f9c5-b191-4ea7-9947-0190429531ec
+- CIMGROUP: General Manager, Mixed-Use (Class A Office & Event Space) | https://jobs.lever.co/cimgroup/118d21a5-0bb5-40ad-a563-25c5272fbf00
+- DNLLC: Operations & Events Coordinator | https://jobs.lever.co/dnllc/4b53b42d-2528-4a69-8f11-c1f1eb87150d
+- DREAMGAMES: Event Specialist, People | https://jobs.lever.co/dreamgames/687ef59f-2424-4254-9d73-7f8e81f08fed
