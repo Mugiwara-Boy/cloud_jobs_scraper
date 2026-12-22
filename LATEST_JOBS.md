@@ -1,6 +1,6 @@
 # LATEST JOBS TO BE PROCESSED BY CLAUDE
 
-- COUPA: Sr Community Experience Specialist (Product Marketing Events)- 11871 | https://jobs.lever.co/coupa/e81e8b92-f4c5-4ec7-9523-d166b4816bce
-- CTI-MD: Security Information and Event Management (SIEM) Engineers - FULLY CLEARED with POLYGRAPH REQUIRED | https://jobs.lever.co/cti-md/c28a1219-0fc1-4a6b-b83c-28a4d3cf21da
-- CYARA: Field Marketing Manager | https://jobs.lever.co/cyara/4d3f1da4-37f3-4c79-8303-a995d60e50b8
-- DESTINATIONKNOT: Adventure & Experiential Travel Consultant | https://jobs.lever.co/destinationknot/a3da5937-c3b1-43b3-8dc1-254aa4bfe14a
+- ANDERSENCORP: Part-Time Events Ambassador - Burnaby, BC | https://jobs.lever.co/andersencorp/a00fc6bb-db3a-44a4-a7a6-337a18d7de8b
+- ANDERSENCORP: Part-Time Events Ambassador - Kelowna, BC | https://jobs.lever.co/andersencorp/89abf2d3-4141-436f-9af1-6142d4aecaf6
+- VIDA: Event Marketer | https://jobs.lever.co/vida/5537fc4e-953d-4c3e-8aea-13b3a64f0ed6
+- RAMP: Field and Events Marketing Manager, UK | https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1
