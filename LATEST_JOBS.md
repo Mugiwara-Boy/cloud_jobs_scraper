@@ -1,6 +1,6 @@
 # LATEST JOBS TO BE PROCESSED BY CLAUDE
 
-- ANDERSENCORP: Part-Time Events Ambassador - Burnaby, BC | https://jobs.lever.co/andersencorp/a00fc6bb-db3a-44a4-a7a6-337a18d7de8b
-- ANDERSENCORP: Part-Time Events Ambassador - Kelowna, BC | https://jobs.lever.co/andersencorp/89abf2d3-4141-436f-9af1-6142d4aecaf6
-- VIDA: Event Marketer | https://jobs.lever.co/vida/5537fc4e-953d-4c3e-8aea-13b3a64f0ed6
-- RAMP: Field and Events Marketing Manager, UK | https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1
+- RAMP: Field and Events Marketing Manager, Canada | https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7
+- BASETEN: Field Marketing Manager | https://jobs.ashbyhq.com/baseten/2c7a4042-6c6b-4059-bfdb-7fa987326edb
+- BASETEN: Strategic Events Manager | https://jobs.ashbyhq.com/baseten/ab894f1d-767a-4a69-a323-8714b141694c
+- CIRCLE: Senior Events Manager | https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc
