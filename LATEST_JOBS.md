@@ -1,6 +1,6 @@
 # LATEST JOBS TO BE PROCESSED BY CLAUDE
 
-- BISNOW: Event Sales Manager | https://jobs.lever.co/bisnow/4461e2ce-6c52-4ec6-be84-cecd35c0ba6c
-- BISNOW: Event Sales Manager | https://jobs.lever.co/bisnow/b2660cfd-ce9f-45e5-9c1e-f6796bdd82a4
-- CIC: Event Coordinator - Osaka, JP | https://jobs.lever.co/cic/1b6d3286-4a04-4214-9403-a83ecf364105
-- DREAMGAMES: Senior Event Specialist, People | https://jobs.lever.co/dreamgames/464546bc-67b4-4edd-beda-f334753faba4
+- CLICKHOUSE: Langfuse - DevRel Engineer, Events & Community (EMEA) | https://jobs.ashbyhq.com/clickhouse/62e56a74-e1a8-4cbd-8314-a6f9788a4dd2
+- CODER: Event Marketing Manager (EMEA) | https://jobs.ashbyhq.com/coder/54798964-b529-49ff-a6e1-c4a4a1f0535e
+- COHERE: Senior Internal Events Manager | https://jobs.ashbyhq.com/cohere/8482aa72-ee61-4b6b-8b8b-a9bca856e5c2
+- COHERE: Senior Specialist, Events  - 6 Month Contract | https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f
