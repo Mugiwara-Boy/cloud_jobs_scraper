@@ -1,6 +1,6 @@
 # LATEST JOBS TO BE PROCESSED BY CLAUDE
 
-- DEUNA: Field Marketing Manager | https://jobs.lever.co/deuna/1a601c46-8747-4b96-b72f-376411152546
-- LEGORA: Events & Field Marketing Manager | https://jobs.ashbyhq.com/legora/bea42162-2e46-46c8-9647-67de67ee04bc
-- LEGORA: Senior Program Manager, Digital Events & Webinars | https://jobs.ashbyhq.com/legora/b14309ad-8473-4c44-b619-bb18ac44ecfc
-- MODAL: Field Marketing Manager | https://jobs.ashbyhq.com/modal/ebce1f95-fcb3-4cfc-9bcd-34da7a1461bf
+- 3DAYBLINDSMANAGEMENTANDSUPPORT: Sales Leadership Development Program Information Session - 3 Day Blinds (Virtual Event) 2/18 | https://job-boards.greenhouse.io/3dayblindsmanagementandsupport/jobs/7634726003
+- 3DAYBLINDSMANAGEMENTANDSUPPORT: Sales Leadership Development Program Information Session - 3 Day Blinds (Virtual Event) 3/2 | https://job-boards.greenhouse.io/3dayblindsmanagementandsupport/jobs/7646193003
+- 3DAYBLINDSMANAGEMENTANDSUPPORT: Sales Leadership Development Program Information Session - 3 Day Blinds (Virtual Event) 3/2 | https://job-boards.greenhouse.io/3dayblindsmanagementandsupport/jobs/7646195003
+- 3DAYBLINDSMANAGEMENTANDSUPPORT: Sales Leadership Development Program Information Session - 3 Day Blinds (Virtual Event) 3/2 | https://job-boards.greenhouse.io/3dayblindsmanagementandsupport/jobs/7646199003
